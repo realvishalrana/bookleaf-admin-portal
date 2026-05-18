@@ -14,13 +14,11 @@ const STATUS_OPTIONS = [
 
 const CATEGORY_OPTIONS = [
   { value: "", label: "All categories" },
-  { value: "ROYALTIES_PAYMENTS", label: "Royalties & Payments" },
-  { value: "BOOK_STATUS_PRODUCTION", label: "Book Status & Production" },
-  { value: "EDITORIAL_CONTENT", label: "Editorial & Content" },
+  { value: "ROYALTY_PAYMENTS", label: "Royalty & Payments" },
+  { value: "ISBN_METADATA", label: "ISBN & Metadata" },
   { value: "PRINTING_QUALITY", label: "Printing & Quality" },
   { value: "DISTRIBUTION_AVAILABILITY", label: "Distribution & Availability" },
-  { value: "CONTRACT_RIGHTS", label: "Contract & Rights" },
-  { value: "AUTHOR_ACCOUNT", label: "Author Account" },
+  { value: "BOOK_STATUS_PRODUCTION", label: "Book Status & Production" },
   { value: "GENERAL_INQUIRY", label: "General Inquiry" },
 ];
 
