@@ -8,6 +8,8 @@ import { TicketFilters } from "./_components/TicketFilters";
 import { StatusBadge } from "@/components/StatusBadge";
 import { PriorityBadge } from "@/components/PriorityBadge";
 import { Pagination } from "@/components/Pagination";
+import { ErrorAlert } from "@/components/ErrorAlert";
+import { LoadingState } from "@/components/LoadingState";
 
 function daysOpen(createdAt: string): number {
   return Math.floor(
@@ -38,13 +40,9 @@ export default function AdminTicketsPage() {
         />
       </div>
 
-      {error && (
-        <p className="mt-3 rounded-md bg-red-50 px-4 py-2 text-sm text-red-600">
-          {error}
-        </p>
-      )}
+      {error && <ErrorAlert message={error} />}
 
-      {loading && <p className="mt-6 text-sm text-slate-500">Loading…</p>}
+      {loading && <LoadingState className="mt-6" />}
 
       {!loading && (
         <div className="mt-6 overflow-x-auto rounded-xl border bg-white shadow-sm">
