@@ -10,7 +10,8 @@ npm install
 npm run dev
 ```
 
-Runs on http://localhost:3001
+Runs on http://localhost:3001 (redirects to `/login`)
+
 
 ## Demo login
 
