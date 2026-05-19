@@ -5,7 +5,7 @@ Next.js internal dashboard for support ticket management.
 ## Setup
 
 ```bash
-cp .env.local.example .env.local
+cp .env.example .env
 npm install
 npm run dev
 ```
